@@ -1,0 +1,14 @@
+torch==2.7.0
+torchvision==0.22.0
+diffusers==0.35.1
+transformers==4.56.2
+accelerate==1.10.1
+timm==1.0.19
+sentencepiece
+protobuf
+numpy==2.2.5
+scipy
+pillow
+matplotlib
+jupyter
+lpips==0.1.4

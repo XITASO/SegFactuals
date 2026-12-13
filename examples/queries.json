@@ -1,0 +1,5 @@
+{
+  "coco_bus": {"source": "bus", "target": "truck", "prompt": "a photo of a truck", "seed": 1925188638},
+  "coco": {"source": "dog", "target": "cat", "prompt": "a photo of a cat", "seed": 8},
+  "isic": {"source": "nevus", "target": "melanoma", "prompt": "a dermoscopy image of a melanoma", "seed": 70067}
+}
